@@ -49,7 +49,7 @@ Users can browse products, search for items, filter products by category, manage
 
 ### D. Check Out Page
 
-![ShopSphere Check Out Page](screenshots/D%20Check%20Out%20Page.png)
+![ShopSphere Checkout Page](screenshots/D%20Check%20Out%20Page.png)
 
 ## 📂 Project Structure
 
@@ -109,6 +109,8 @@ https://github.com/Krithikadp759/ShopSphere-Ecommerce-Website
 
 **Live Website:**  
 https://Krithikadp759.github.io/ShopSphere-Ecommerce-Website/
+
+*Note: The live website link requires GitHub Pages to be enabled and successfully deployed.*
 
 ## 🔮 Future Enhancements
 

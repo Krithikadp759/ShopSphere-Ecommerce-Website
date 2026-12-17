@@ -1,125 +1,111 @@
 # 🛍️ ShopSphere – Responsive E-Commerce Website
 
-A modern and responsive e-commerce website developed using **HTML5, CSS3, and JavaScript**. ShopSphere provides an interactive online shopping experience with product search, category filtering, sorting, wishlist management, shopping cart functionality, and checkout form validation.
+ShopSphere is a responsive front-end e-commerce website developed using **HTML, CSS, and JavaScript**. It provides an interactive online shopping experience with product browsing, searching, filtering, sorting, wishlist management, shopping cart functionality, and checkout form validation.
 
-## 🚀 Project Overview
+This project demonstrates front-end development skills, responsive web design, and JavaScript-based application functionality.
 
-ShopSphere is a frontend web development project designed to demonstrate practical skills in responsive web design, JavaScript programming, DOM manipulation, and browser storage.
+## 🚀 Technologies Used
 
-Users can browse products, search for items, filter products by category, manage their shopping cart, and save their favourite products.
-
-## 🛠️ Technologies Used
-
-- **HTML5** – Website structure and content.
-- **CSS3** – Responsive layouts, styling, animations, and transitions.
-- **JavaScript (ES6)** – Interactive functionality and DOM manipulation.
-- **LocalStorage** – Persistent cart and wishlist data.
-- **Git & GitHub** – Version control and project hosting.
-- **GitHub Pages** – Website deployment.
+- **HTML5** – Website structure
+- **CSS3** – Styling, layouts, and responsive design
+- **JavaScript (ES6)** – Interactive functionality and dynamic content
+- **LocalStorage** – Persistent cart and wishlist data
+- **Git & GitHub** – Version control and project hosting
+- **VS Code** – Development environment
 
 ## ✨ Key Features
 
-1. Modern and responsive homepage.
-2. Product listing with attractive product cards.
+1. Responsive e-commerce homepage.
+2. Product listing with product cards.
 3. Product search functionality.
-4. Category-based product filtering.
-5. Product sorting by price and name.
-6. Add and remove products from shopping cart.
-7. Increase and decrease product quantities.
-8. Wishlist functionality.
-9. Automatic cart subtotal calculation.
-10. Checkout form with input validation.
-11. LocalStorage integration to preserve cart and wishlist data.
-12. Responsive navigation for mobile devices.
-13. Newsletter subscription form interaction.
+4. Product filtering by category.
+5. Product sorting options.
+6. Add-to-cart functionality.
+7. Shopping cart management.
+8. Increase and decrease product quantities.
+9. Remove products from the cart.
+10. Wishlist functionality.
+11. Checkout form with input validation.
+12. LocalStorage integration to preserve cart and wishlist data.
+13. Responsive navigation for mobile devices.
+14. Newsletter subscription form interaction.
 
 ## 📸 Project Screenshots
 
 ### A. Home Page
 
-![ShopSphere Home Page](screenshots/A.%20Home%20Page.png)
+![ShopSphere Home Page](A.%20Home%20Page.png)
 
 ### B. Product Listing
 
-![ShopSphere Product Listing](screenshots/B.%20Product%20Listing.png)
+![ShopSphere Product Listing](B.%20Product%20Listing.png)
 
 ### C. Shopping Cart
 
-![ShopSphere Shopping Cart](screenshots/C.%20Shopping%20Cart.png)
+![ShopSphere Shopping Cart](C.%20Shopping%20Cart.png)
 
 ### D. Check Out Page
 
-![ShopSphere Checkout Page](screenshots/D.%20Check%20Out%20Page.png)
+![ShopSphere Checkout Page](D.%20Check%20Out%20Page.png)
 
 ## 📂 Project Structure
 
 ```text
-ShopSphere_HTML_CSS_JS_Project/
+ShopSphere-Ecommerce-Website/
+│
+├── A. Home Page.png
+├── B. Product Listing.png
+├── C. Shopping Cart.png
+├── D. Check Out Page.png
 │
 ├── index.html
 ├── styles.css
 ├── script.js
-├── README.md
-│
-└── screenshots/
-    ├── A. Home Page.png
-    ├── B. Product Listing.png
-    ├── C. Shopping Cart.png
-    └── D. Check Out Page.png
+└── README.md
 ```
 
-## ▶️ How to Run the Project
+## 💻 How to Run the Project
 
-### Prerequisites
+1. Clone this repository:
 
-- Visual Studio Code
-- Google Chrome or any modern web browser
-- Live Server extension in VS Code
+   ```bash
+   git clone https://github.com/Krithikadp759/ShopSphere-Ecommerce-Website.git
+   ```
 
-### Execution Steps
-
-1. Clone or download this repository.
 2. Open the project folder in Visual Studio Code.
-3. Install the Live Server extension.
-4. Open `index.html`.
-5. Right-click and select **Open with Live Server**.
-6. The ShopSphere website will open in your default browser.
 
-No additional installation or build commands are required.
+3. Open `index.html` in your browser.
 
-## 🧪 Testing Checklist
+4. Alternatively, install the **Live Server** extension in VS Code, right-click `index.html`, and select **Open with Live Server**.
 
-- [ ] Verify homepage loading and navigation.
-- [ ] Verify product search functionality.
-- [ ] Verify category filtering.
-- [ ] Verify product sorting.
-- [ ] Verify adding products to the cart.
-- [ ] Verify increasing and decreasing quantities.
-- [ ] Verify removing products from the cart.
-- [ ] Verify wishlist functionality.
-- [ ] Verify LocalStorage persistence after refreshing.
-- [ ] Verify checkout form validation.
-- [ ] Verify successful demo checkout.
-- [ ] Verify responsive design on mobile devices.
+5. Explore the website and test its shopping features.
 
-## 🌐 Project Links
+## 🧪 Functionalities to Test
 
-**GitHub Repository:**  
-https://github.com/Krithikadp759/ShopSphere-Ecommerce-Website
+- Search for products.
+- Filter products by category.
+- Sort products.
+- Add products to the cart.
+- Update product quantities.
+- Remove products from the cart.
+- Add and remove wishlist items.
+- Refresh the page and verify LocalStorage persistence.
+- Fill in the checkout form and test input validation.
+- Test the website on different screen sizes.
 
-**Live Website:**  
-https://Krithikadp759.github.io/ShopSphere-Ecommerce-Website/
+## 🔗 Project Links
 
-*Note: The live website requires GitHub Pages to be enabled and successfully deployed.*
+- **GitHub Repository:** [ShopSphere – E-Commerce Website](https://github.com/Krithikadp759/ShopSphere-Ecommerce-Website)
+- **Portfolio:** [Krithika D P – Portfolio](https://krithika-ai-soul.lovable.app)
 
 ## 🔮 Future Enhancements
 
-- Backend integration using Java, Python, or Node.js.
-- Database integration for product and customer information.
+- Backend integration using Java or Python.
+- Database integration for product and user information.
 - User registration and login authentication.
 - Secure payment gateway integration.
 - Order tracking and order history.
-- Automated UI testing using Selenium or Playwright.
+- Automated testing using Selenium or Playwright.
 
 ## 👩‍💻 Developer
 
@@ -127,11 +113,9 @@ https://Krithikadp759.github.io/ShopSphere-Ecommerce-Website/
 
 2026 Graduate – Artificial Intelligence and Machine Learning
 
-- **GitHub:** https://github.com/Krithikadp759
-- **Portfolio:** https://krithika-ai-soul.lovable.app
+- GitHub: [Krithikadp759](https://github.com/Krithikadp759)
+- Portfolio: [Personal Portfolio](https://krithika-ai-soul.lovable.app)
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
-
-**Developed with HTML5, CSS3, and JavaScript.**
+⭐ If you find this project interesting, consider giving the repository a star!

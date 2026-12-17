@@ -1,6 +1,6 @@
 # 🛍️ ShopSphere – Responsive E-Commerce Website
 
-A modern, responsive e-commerce website built using **HTML5, CSS3, and JavaScript**. ShopSphere provides an interactive online shopping experience with product search, category filtering, sorting, wishlist management, shopping cart functionality, and checkout form validation.
+A modern and responsive e-commerce website developed using **HTML5, CSS3, and JavaScript**. ShopSphere provides an interactive online shopping experience with product search, category filtering, sorting, wishlist management, shopping cart functionality, and checkout form validation.
 
 ## 🚀 Project Overview
 
@@ -110,7 +110,7 @@ https://github.com/Krithikadp759/ShopSphere-Ecommerce-Website
 **Live Website:**  
 https://Krithikadp759.github.io/ShopSphere-Ecommerce-Website/
 
-*Note: The live website link will work after enabling GitHub Pages and successfully deploying the project.*
+*Note: The live website requires GitHub Pages to be enabled and successfully deployed.*
 
 ## 🔮 Future Enhancements
 

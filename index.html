@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShopSphere — a responsive demo storefront built with HTML, CSS and JavaScript.">
+  <title>ShopSphere | Everyday finds, thoughtfully picked</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little something for your everyday <span>✦</span> Free shipping on orders over ₹1,999</div>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="ShopSphere home">shop<span>sphere.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#shop">Shop</a><a href="#story">Our story</a><a href="#newsletter">Newsletter</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="wishlistJump" aria-label="Go to wishlist">♡ <span id="wishlistCount">0</span></button>
+      <button class="icon-btn cart-trigger" id="cartOpen" aria-label="Open shopping cart">Bag <span id="cartCount" class="count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY EDIT · 2026</p>
+        <h1>Good things.<br><em>Great finds.</em></h1>
+        <p class="hero-description">Thoughtful essentials for work, weekends and everything in between. Find your next favourite.</p>
+        <a class="primary-btn" href="#shop">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="sparkle">✳</span><span>Curated picks, made for real life.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div>
+        <div class="hero-sticker">FIND<br>YOUR<br>FAVOURITE <span>✦</span></div>
+        <div class="hero-caption">THE LITTLE THINGS<br>MAKE THE DAY.</div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Store benefits">
+      <div><span>✳</span> Carefully selected</div><div><span>↗</span> Easy returns</div><div><span>♡</span> Made for everyday</div><div><span>◎</span> Secure demo checkout</div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">A GOOD PLACE TO START</p><h2>Shop the <em>collection.</em></h2></div>
+        <p class="muted">A few well-picked things to make<br>your everyday a little brighter.</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="categoryFilters" aria-label="Filter by category">
+          <button class="filter-btn active" data-category="All">All finds</button>
+          <button class="filter-btn" data-category="Tech">Tech</button>
+          <button class="filter-btn" data-category="Home">Home</button>
+          <button class="filter-btn" data-category="Style">Style</button>
+          <button class="filter-btn" data-category="Wellness">Wellness</button>
+        </div>
+        <div class="toolbar-right">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Find something..." aria-label="Search products"></label>
+          <select id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option><option value="name">Name: A to Z</option></select>
+        </div>
+      </div>
+      <p class="results-line" id="resultsLine" aria-live="polite"></p>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><span>⌕</span><h3>No finds just yet.</h3><p>Try another search or category.</p><button class="text-btn" id="clearFilters">Clear filters ↗</button></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-art"><div class="story-circle">LESS, BUT<br><em>better.</em></div></div>
+      <div class="story-copy"><p class="eyebrow">A NOTE FROM US</p><h2>Everyday things,<br><em>picked with care.</em></h2><p>We believe the best finds aren't always the loudest. ShopSphere is a little demo store built around useful, lovely things — thoughtfully presented and easy to explore.</p><a href="#shop" class="text-btn">Find your next favourite ↗</a></div>
+    </section>
+
+    <section class="newsletter" id="newsletter"><div><p class="eyebrow">A GOOD EMAIL, ONCE IN A WHILE</p><h2>Stay in the <em>loop.</em></h2><p>New finds and little updates. No noise.</p></div><form id="newsletterForm" class="newsletter-form"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" placeholder="Your email address" required><button type="submit">Sign me up ↗</button><small id="newsletterMessage" aria-live="polite"></small></form></section>
+  </main>
+
+  <footer><a class="logo" href="#">shop<span>sphere.</span></a><p>A thoughtfully curated demo storefront.</p><p>© 2026 ShopSphere · Built with HTML, CSS & JavaScript</p></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR PICKS</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="close-btn" id="cartClose" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="primary-btn checkout-btn" id="checkoutOpen">Continue to checkout ↗</button><button class="text-btn continue-shopping" id="continueShopping">Continue shopping</button></div>
+  </aside>
+
+  <dialog class="checkout-dialog" id="checkoutDialog">
+    <form id="checkoutForm" class="checkout-form">
+      <div class="drawer-header"><div><p class="eyebrow">ALMOST YOURS</p><h2>Checkout</h2></div><button type="button" class="close-btn" id="checkoutClose" aria-label="Close checkout">×</button></div>
+      <p class="muted">Demo checkout only — no payment will be collected.</p>
+      <label>Full name<input name="name" type="text" placeholder="Your name" required minlength="2"></label>
+      <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
+      <label>Delivery address<textarea name="address" rows="3" placeholder="House / street / city" required minlength="8"></textarea></label>
+      <div class="checkout-total"><span>Order total</span><strong id="checkoutTotal">₹0</strong></div>
+      <button class="primary-btn checkout-btn" type="submit">Place demo order ↗</button>
+      <p class="form-message" id="checkoutMessage" aria-live="polite"></p>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

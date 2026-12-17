@@ -37,19 +37,19 @@ Users can browse products, search for items, filter products by category, manage
 
 ### A. Home Page
 
-![ShopSphere Home Page](screenshots/A%20Home%20Page.png)
+![ShopSphere Home Page](screenshots/A.%20Home%20Page.png)
 
 ### B. Product Listing
 
-![ShopSphere Product Listing](screenshots/B%20Product%20Listing.png)
+![ShopSphere Product Listing](screenshots/B.%20Product%20Listing.png)
 
 ### C. Shopping Cart
 
-![ShopSphere Shopping Cart](screenshots/C%20Shopping%20Cart.png)
+![ShopSphere Shopping Cart](screenshots/C.%20Shopping%20Cart.png)
 
 ### D. Check Out Page
 
-![ShopSphere Checkout Page](screenshots/D%20Check%20Out%20Page.png)
+![ShopSphere Checkout Page](screenshots/D.%20Check%20Out%20Page.png)
 
 ## 📂 Project Structure
 
@@ -62,10 +62,10 @@ ShopSphere-Ecommerce-Website/
 ├── README.md
 │
 └── screenshots/
-    ├── A Home Page.png
-    ├── B Product Listing.png
-    ├── C Shopping Cart.png
-    └── D Check Out Page.png
+    ├── A. Home Page.png
+    ├── B. Product Listing.png
+    ├── C. Shopping Cart.png
+    └── D. Check Out Page.png
 ```
 
 ## ▶️ How to Run the Project
@@ -110,7 +110,7 @@ https://github.com/Krithikadp759/ShopSphere-Ecommerce-Website
 **Live Website:**  
 https://Krithikadp759.github.io/ShopSphere-Ecommerce-Website/
 
-*Note: The live website link requires GitHub Pages to be enabled and successfully deployed.*
+*Note: The live website requires GitHub Pages to be enabled and successfully deployed.*
 
 ## 🔮 Future Enhancements
 
@@ -133,5 +133,7 @@ https://Krithikadp759.github.io/ShopSphere-Ecommerce-Website/
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+
+**Developed with HTML5, CSS3 and JavaScript.**
 
 **Developed with HTML5, CSS3 and JavaScript.**

@@ -1,12 +1,12 @@
 # 🛍️ ShopSphere – Responsive E-Commerce Website
 
-A modern, responsive e-commerce storefront developed using **HTML5, CSS3 and JavaScript**. ShopSphere provides an interactive shopping experience with product search, category filtering, sorting, wishlist management, shopping cart functionality and checkout form validation.
+A modern and responsive e-commerce website developed using **HTML5, CSS3 and JavaScript**. ShopSphere provides an interactive online shopping experience with product search, category filtering, sorting, wishlist management, shopping cart functionality and checkout form validation.
 
 ## 🚀 Project Overview
 
 ShopSphere is a frontend web development project designed to demonstrate practical skills in responsive web design, JavaScript programming, DOM manipulation and browser storage.
 
-Users can browse products, search for items, filter categories, manage their shopping cart and save favourite products.
+Users can browse products, search for items, filter products by category, manage their shopping cart and save their favourite products.
 
 ## 🛠️ Technologies Used
 
@@ -19,7 +19,7 @@ Users can browse products, search for items, filter categories, manage their sho
 
 ## ✨ Key Features
 
-1. Responsive homepage with modern user interface.
+1. Modern and responsive homepage.
 2. Product listing with attractive product cards.
 3. Product search functionality.
 4. Category-based product filtering.
@@ -33,24 +33,23 @@ Users can browse products, search for items, filter categories, manage their sho
 12. Responsive navigation for mobile devices.
 13. Newsletter subscription form interaction.
 
-## 📸 Screenshots
+## 📸 Project Screenshots
 
-The following screenshots demonstrate the website's user interface and functionality.
+### A. Home Page
 
-### 1. Homepage
-![ShopSphere Homepage](screenshots/homepage.png)
+![ShopSphere Home Page](screenshots/A%20Home%20Page.png)
 
-### 2. Product Listing
-![Product Listing](screenshots/products.png)
+### B. Product Listing
 
-### 3. Shopping Cart
-![Shopping Cart](screenshots/cart.png)
+![ShopSphere Product Listing](screenshots/B%20Product%20Listing.png)
 
-### 4. Checkout Page
-![Checkout Page](screenshots/checkout.png)
+### C. Shopping Cart
 
-### 5. Mobile Responsive View
-![Mobile Responsive View](screenshots/mobile-view.png)
+![ShopSphere Shopping Cart](screenshots/C%20Shopping%20Cart.png)
+
+### D. Check Out Page
+
+![ShopSphere Check Out Page](screenshots/D%20Check%20Out%20Page.png)
 
 ## 📂 Project Structure
 
@@ -63,16 +62,16 @@ ShopSphere-Ecommerce-Website/
 ├── README.md
 │
 └── screenshots/
-    ├── homepage.png
-    ├── products.png
-    ├── cart.png
-    ├── checkout.png
-    └── mobile-view.png
+    ├── A Home Page.png
+    ├── B Product Listing.png
+    ├── C Shopping Cart.png
+    └── D Check Out Page.png
 ```
 
 ## ▶️ How to Run the Project
 
 ### Prerequisites
+
 - Visual Studio Code
 - Google Chrome or any modern web browser
 - Live Server extension in VS Code
@@ -90,8 +89,6 @@ No additional installation or build commands are required.
 
 ## 🧪 Testing Checklist
 
-The following functionalities can be tested:
-
 - [ ] Verify homepage loading and navigation.
 - [ ] Verify product search functionality.
 - [ ] Verify category filtering.
@@ -105,13 +102,13 @@ The following functionalities can be tested:
 - [ ] Verify successful demo checkout.
 - [ ] Verify responsive design on mobile devices.
 
-## 🌐 Live Demo
+## 🌐 Project Links
 
 **GitHub Repository:**  
 https://github.com/Krithikadp759/ShopSphere-Ecommerce-Website
 
 **Live Website:**  
-Add your GitHub Pages URL here after deployment.
+https://Krithikadp759.github.io/ShopSphere-Ecommerce-Website/
 
 ## 🔮 Future Enhancements
 
@@ -128,11 +125,11 @@ Add your GitHub Pages URL here after deployment.
 
 2026 Graduate – Artificial Intelligence and Machine Learning
 
-- GitHub: https://github.com/Krithikadp759
-- Portfolio: https://krithika-ai-soul.lovable.app
+- **GitHub:** https://github.com/Krithikadp759
+- **Portfolio:** https://krithika-ai-soul.lovable.app
 
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
 
-**Developed with HTML, CSS and JavaScript.**
+**Developed with HTML5, CSS3 and JavaScript.**
